@@ -1,0 +1,14 @@
+.app__footer {
+  background: black;
+  color: white;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  margin-top: auto;
+}
+
+.app__footer-text {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-style: italic;
+}
